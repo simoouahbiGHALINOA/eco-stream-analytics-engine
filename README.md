@@ -1,5 +1,7 @@
-# Scott Tolinski
+# ECO-SYS Stream Analytics Engine
 
-![ Scott Tolinski ](https://github.com/stolinski.png?size=200)
+**Domain:** Analytics and data systems
 
-GitHub profile: https://github.com/stolinski
+**Project concept:** Support data quality, streaming analytics, metrics, and transparent decision dashboards.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
