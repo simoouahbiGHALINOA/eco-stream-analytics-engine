@@ -1,5 +1,5 @@
 {
-  "name": "eco-stream-analytics-engine",
+  "name": "@eco/stream-analytics-engine",
   "version": "1.0.0",
   "private": true,
   "type": "module",
